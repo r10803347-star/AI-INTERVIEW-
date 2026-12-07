@@ -18,7 +18,7 @@ st.markdown("""
 
 /* Main Background */
 .stApp {
-    background: linear-gradient(135deg, #071426, #102B46);
+    background: linear-gradient(135deg, #ff2a2a, #8b0000);
     color: white;
 }
 
@@ -133,7 +133,7 @@ with st.sidebar:
 
     with st.expander("👤 Tab 1 - My Profile", expanded=True):
 
-        st.markdown("### Krithik A")
+        st.markdown("### RAJKUMAR.S")
 
         st.write("🎓 **Year:** 3rd Year")
 
@@ -176,7 +176,7 @@ st.markdown(
 )
 
 st.markdown(
-    '<div class="subtitle">Created by Krithik A</div>',
+    '<div class="subtitle">Created by RAJKUMAR.S</div>',
     unsafe_allow_html=True
 )
 
