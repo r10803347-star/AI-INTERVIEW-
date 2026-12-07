@@ -18,7 +18,7 @@ st.markdown("""
 
 /* Main Background */
 .stApp {
-    background: linear-gradient(135deg, #0D2B52 0%, #1D5BA6 100%);
+    background: linear-gradient(135deg, #261B07, #463210);
     color: white;
 }
 
